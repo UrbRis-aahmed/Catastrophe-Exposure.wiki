@@ -1,0 +1,1 @@
+Construction type describes the primary materials and structural system used in a building, such as wood frame, masonry, concrete, or steel. It is a critical exposure attribute in catastrophe modeling because it strongly influences how buildings respond to hazards like wind, earthquake, and fire, and therefore affects damage severity and loss outcomes.
