@@ -1,0 +1,1 @@
+Number of stories represents the vertical height of a building measured by its floors above ground. It is an important exposure attribute in catastrophe modeling because building height affects structural behavior, wind loading, occupancy distribution, and damage patterns across hazards such as wind, earthquake, and flood.
