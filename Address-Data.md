@@ -1,3 +1,1 @@
-Welcome to the Catastrophe-Exposure wiki!
-
 Obtaining the official Hamilton address data from the City of Hamilton Open Data Portal is the first foundational step in building an exposure dataset. These municipal address records provide a standardized reference layer that will be used to geocode locations, enabling consistent spatial alignment with parcels, buildings, hazards, and other risk-relevant datasets used in subsequent analysis.
