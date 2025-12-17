@@ -1,0 +1,1 @@
+Major usage describes the primary function of a building, such as residential, commercial, industrial, or institutional. It is a key exposure attribute in catastrophe modeling because occupancy type influences vulnerability, replacement cost, and loss behavior, and helps distinguish how different buildings are used, valued, and impacted during catastrophic events.
