@@ -1,1 +1,3 @@
-Welcome to the Catastrophe-Exposure wiki!
+This wiki documents the structure, sources, assumptions, and methods used to build the Hamilton, Ontario exposure dataset. It is intended to provide clear, practical guidance on how raw open data is transformed into risk-relevant exposure attributes suitable for catastrophe modeling and disaster analysis.
+
+Rather than presenting the dataset as authoritative or complete, this wiki emphasizes transparency and reproducibility. Each attribute is described in terms of why it matters, how it is derived, what proxies are used, and what limitations remain. The goal is to enable users to understand, rebuild, challenge, or extend the dataset with confidence, whether for research, insurance applications, or urban risk studies.
