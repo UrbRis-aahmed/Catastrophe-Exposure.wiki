@@ -1,0 +1,1 @@
+Value represents the estimated cost to repair or replace a building in the event of damage and is a critical component of an exposure dataset. In catastrophe modeling, value translates physical damage into financial loss and is often derived from replacement cost, assessed value adjusted with appropriate factors, or floor area multiplied by cost-per-square-foot assumptions.
