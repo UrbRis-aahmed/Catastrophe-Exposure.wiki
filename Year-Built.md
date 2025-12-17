@@ -1,0 +1,1 @@
+Year built indicates when a structure was originally constructed and is a critical exposure attribute in catastrophe modeling because it reflects the building codes, materials, and construction practices in place at the time of construction, which strongly influence vulnerability and expected damage during catastrophic events.
